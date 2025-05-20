@@ -1,4 +1,4 @@
-# [MOLOA🎮](https://github.com/AkoIsCat/PayTime/wiki)
+# [PayTime💸](https://github.com/AkoIsCat/PayTime/wiki)
 
 ## [✨프로젝트 소개]()
 
