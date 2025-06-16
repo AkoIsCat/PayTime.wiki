@@ -7,7 +7,4 @@
 - [🔦 설치 가이드](https://github.com/AkoIsCat/PayTime/wiki/%E2%9A%99%EF%B8%8F-%EC%84%A4%EC%B9%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [📜 커밋 가이드](https://github.com/AkoIsCat/PayTime/wiki/%F0%9F%93%9C-%EC%BB%A4%EB%B0%8B-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
-
-## [🧐 고민]()
-
 ## [⚽ Trouble Shooting]()
